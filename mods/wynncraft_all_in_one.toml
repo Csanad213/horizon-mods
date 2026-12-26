@@ -33,12 +33,9 @@ The mod runs in Horizon, which is made for Minecraft 26.4.1, and works on server
 
 ## Multiplayer: check the server's rules first
 
-This mod is made for a multiplayer server. **Some of its features may not be allowed on a server or may trigger an anticheat, so check the server's rules before you join with it.** One feature that changes your input is **on from the start**:
+This mod is made for a multiplayer server. **Some of its features may not be allowed on a server or may trigger an anticheat, so check the server's rules before you join with it.** These change your input and are off until you turn them on in the settings:
 
-- walking while the mod's own map is open: your movement keys go on working there. Turn it off in the settings with "Walk while the map is open".
-
-These change your input and are off until you turn them on in the settings:
-
+- walking while the mod's own map is open: your movement keys go on working there
 - one-press spell keys. Once they are on, holding a key casts that same spell again until you let go, also without mana, when Wynncraft takes health instead. The repeating has its own switch.
 - continuing a dialogue when its voice is done (one press of sneak for each line; it never picks an answer)
 - holding back healing potions while your health is high
@@ -86,12 +83,12 @@ tags = ["wynncraft", "map", "minimap", "quests", "hud", "tooltips", "port"]
 screenshots = ["screenshots/wynncraft_all_in_one/tracker.jpg", "screenshots/wynncraft_all_in_one/content-book.jpg", "screenshots/wynncraft_all_in_one/market.jpg", "screenshots/wynncraft_all_in_one/seaskipper.jpg", "screenshots/wynncraft_all_in_one/quests.jpg", "screenshots/wynncraft_all_in_one/spells.jpg"]
 
 [[versions]]
-version = "0.28.1"
+version = "0.28.2"
 published = "2026-12-26"
 game = "26.4.1"
 file = "wynncraft_all_in_one.hmod"
-sha256 = "ba5a416fef59014baad2828384474446e2bc909ac50859b8647333d690ead37e"
-changelog = "Colour codes no longer show as letters, and marker beams reach the top of the world. New: class bars as in Wynntils, an experience bar, M always opens the map, and walking while the map is open (changes input, on by default, can be turned off). With the spell keys on (off by default), holding a key casts the same spell again."
+sha256 = "8741d222f849fc3aa7106c384c1aaddf3037edadf7ffe8c787a6dfbe352c0932"
+changelog = "Colour codes no longer show as letters, and marker beams reach the top of the world. New: class bars as in Wynntils, an experience bar, M always opens the map, and walking while the map is open (changes input, off by default). With the spell keys on (off by default), holding a key casts the same spell again."
 
 [[versions]]
 version = "0.28.0"
